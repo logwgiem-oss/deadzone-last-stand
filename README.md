@@ -1,30 +1,32 @@
 # DEADZONE: LAST STAND
 
-A responsive, top-down 2D wave-survival arcade game. Runs directly in a modern browser with no build step or external dependencies.
+A responsive top-down arcade survival game built with Phaser 3 and Vite.
 
-## Play
+## Run locally
 
-Open the GitHub Pages site after enabling Pages for this repository:
+```bash
+npm install
+npm run dev
+```
 
-**Settings → Pages → Deploy from a branch → main → /(root) → Save**
+## Production build
 
-Once GitHub finishes publishing, the game will be available at:
-
-https://logwgiem-oss.github.io/deadzone-last-stand/
+```bash
+npm run build
+npm run preview
+```
 
 ## Controls
+- Desktop: WASD / arrow keys to move, mouse to aim and fire, R to reload, Esc to pause.
+- Touch: drag the lower-left side to move; tap/hold the right side to aim and fire; use RELOAD to refill.
 
-- **Desktop:** WASD or arrow keys to move, mouse to aim, click to fire, R to reload, Esc to pause.
-- **Touch devices:** left virtual stick to move, FIRE to shoot, RELOAD to reload.
+## Systems
+- Phaser scene-based architecture and procedural artwork.
+- Player health, ammunition, reloading and combat.
+- Walker, runner and brute enemy types.
+- Escalating waves, score, kills and persistent personal best.
+- Between-wave upgrades for damage, health and magazine capacity.
+- Responsive mobile input and GitHub Actions Pages deployment.
 
-## Features
-
-- Top-down canvas gameplay with animated enemies and particle effects
-- Escalating waves and tougher enemy variants
-- Ammo, reloading, health, score and local high-score saving
-- Between-wave upgrades
-- Pause, game-over and restart screens
-- Responsive layout for phones, tablets and desktop
-- Procedural sound effects (start audio with the first interaction)
-
-All game code is in `index.html`. No install or compilation is required.
+## GitHub Pages
+In Settings → Pages, select **GitHub Actions** as the source. The workflow builds Vite and publishes dist/ after pushes to main.
