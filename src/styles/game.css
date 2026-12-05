@@ -1,5 +1,1 @@
-@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Mono:wght@400;500&display=swap');
-:root{font-family:'DM Mono',ui-monospace,monospace;color:#e9eee7;background:#080d0b;font-synthesis:none;text-rendering:optimizeLegibility}
-*{box-sizing:border-box}html,body,#game{margin:0;width:100%;height:100%;min-height:320px;overflow:hidden;background:#080d0b}
-body{touch-action:none;overscroll-behavior:none}#game{position:fixed;inset:0;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
-canvas{display:block;width:100%;height:100%;touch-action:none;outline:none}
+:root{color-scheme:dark;font-family:Inter,ui-sans-serif,system-ui,sans-serif;background:#070b0a;color:#edf2e9;font-synthesis:none;text-rendering:optimizeLegibility}*{box-sizing:border-box}html,body,#game{width:100%;height:100%;min-height:320px;margin:0;overflow:hidden;background:#070b0a}body{touch-action:none;overscroll-behavior:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}#game{position:fixed;inset:0;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}canvas{display:block;width:100%;height:100%;touch-action:none;outline:none}
